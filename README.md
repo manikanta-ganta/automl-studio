@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automated Machine Learning Platform
 
 An intermediate-level Streamlit application that performs dataset-independent machine learning workflows for structured CSV and XLSX data. It supports classification and regression without hardcoding dataset-specific columns or preprocessing rules.
@@ -188,3 +189,7 @@ No secrets or environment variables are required for the core application.
 ## Known Scope
 
 The application is intended for structured tabular classification and regression. It does not include cloud storage, databases, authentication, real-time training, deep learning, or distributed processing.
+=======
+# automl-studio
+An end-to-end AutoML platform for automated classification and regression using Python, Scikit-learn, and Streamlit.
+>>>>>>> origin/main
