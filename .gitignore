@@ -1,0 +1,61 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Test and coverage output
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Streamlit local state
+.streamlit/secrets.toml
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated models and predictions
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+*.pickle
+predictions.csv
+model_metadata.json
+
+# Uploaded datasets
+data/
+datasets/
+*.csv
+*.xlsx
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
